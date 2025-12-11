@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Donna Fashion — Produtos Profissionais</title>
+
+  <!-- Ionicons (mantive) -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <img id="logo" class="logo" src="images/Donna Fashion Logo.png" alt="Donna Fashion — logo">
+      <div>
+        <div style="font-weight:800">Donna Fashion</div>
+        <div style="font-size:.86rem;color:rgba(255,255,255,0.85)">Beleza profissional e confiança</div>
+      </div>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li class="tel" aria-hidden="false"><ion-icon name="call" style="font-size:18px"></ion-icon><span>+55 77 9842-2081</span></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" role="region" aria-label="Banner principal">
+    <div class="hero-inner animate-item">
+      <h1>Produtos Profissionais para seu salão</span></h1>
+      <p>Fornecemos linhas selecionadas para revitalização capilar — resultados visíveis com segurança e tecnologia. Produtos testados por profissionais e desenvolvidos para salão.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary" onclick="location.href='#produtos'"><ion-icon name="cart" style="font-size:18px"></ion-icon> Ver produtos</button>
+        <button class="btn btn-secondary" onclick="location.href='#contato'"><ion-icon name="logo-whatsapp" style="font-size:18px"></ion-icon> Fale conosco</button>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="intro animate-item">
+      <h2>Sobre a Donna Fashion</h2>
+      <p>Somos uma distribuidora e fabricante de insumos profissionais para cabelos. Nossa seleção prioriza eficácia, segurança e custo-benefício para salões e técnicos que buscam resultados duradouros.</p>
+    </section>
+
+    <section class="vitrine-images-container">
+      <div class="vitrine-images">
+        <img src="images/vitrine/mel-com-banana-mockup.jpg" alt="Profissional aplicando tratamento capilar" />
+        <img src="images/vitrine/mockup-japonesa-shampoo.jpg" alt="Linha de produtos Donna Fashion para cabelos" />
+      </div>
+    </section>
+
+    <!-- Produtos: Botox -->
+    <section id="produtos" class="products">
+      <div class="section-title">
+        <h3>Produtos — Botox Capilar</h3>
+        <p>Tratamentos reconstrutores, hidratantes e finalizadores para todos os tipos de fio.</p>
+      </div>
+
+      <div class="product-list">
+        <!-- card exemplo repetível -->
+        <article class="product-card animate-item" aria-labelledby="p1">
+          <img src="images/products/botox/WhatsApp_Image_2025-10-24_at_5.33.03_PM-removebg-preview.png" alt="Plástica dos Fios Botox Premium">
+          <h4 id="p1">Plástica dos Fios Botox</h4>
+          <div class="desc">Reconstrutor profundo com ação antioxidante e brilho intenso. Indicado para fios danificados.</div>
+          <div class="price">R$ 79,99</div>
+          <div class="action">
+            <a class="whatsapp" href="https://wa.me/557798422081?text=Ol%C3%A1%2C+quero+informações+sobre+Botox+Premium" target="_blank" rel="noopener">
+              <ion-icon name="logo-whatsapp"></ion-icon> Comprar / Info
+            </a>
+            <span class="tag">Profissional</span>
+          </div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="p1">
+          <img src="images/products/botox/WhatsApp_Image_2025-10-24_at_5.33.34_PM-removebg-preview.png" alt="Plástica dos Fios Botox Premium">
+          <h4 id="p1">Plástica dos Fios — Botox Premium</h4>
+          <div class="desc">Reconstrutor profundo com ação antioxidante e brilho intenso. Indicado para fios danificados.</div>
+          <div class="price">R$ 79,99</div>
+          <div class="action">
+            <a class="whatsapp" href="https://wa.me/557798422081?text=Ol%C3%A1%2C+quero+informações+sobre+Botox+Premium" target="_blank" rel="noopener">
+              <ion-icon name="logo-whatsapp"></ion-icon> Comprar / Info
+            </a>
+            <span class="tag">Profissional</span>
+          </div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="p2">
+          <img src="images/products/botox/WhatsApp_Image_2025-10-24_at_5.34.20_PM-removebg-preview.png" alt="White Botox">
+          <h4 id="p2">White Botox</h4>
+          <div class="desc">Ação hidratante imediata — desembaraço e leveza sem pesar.</div>
+          <div class="price">R$ 29,99</div>
+          <div class="action">
+            <a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Saiba mais</a>
+            <span class="tag">Hidratação</span>
+          </div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="p3">
+          <img src="images/products/botox/WhatsApp_Image_2025-10-24_at_5.34.53_PM-removebg-preview.png" alt="Botox Lipotina">
+          <h4 id="p3">Botox Lipotina</h4>
+          <div class="desc">Fórmula nutritiva com blend de lipídios para selagem das cutículas.</div>
+          <div class="price">R$ 49,99</div>
+          <div class="action">
+            <a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Saiba mais</a>
+          </div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="p3">
+          <img src="images/products/botox/WhatsApp_Image_2025-10-24_at_5.35.13_PM-removebg-preview.png" alt="Botox Lipotina">
+          <h4 id="p3">Botox Lipotina</h4>
+          <div class="desc">Fórmula nutritiva com blend de lipídios para selagem das cutículas.</div>
+          <div class="price">R$ 49,99</div>
+          <div class="action">
+            <a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Saiba mais</a>
+          </div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="p3">
+          <img src="images/products/botox/WhatsApp_Image_2025-10-24_at_5.35.32_PM-removebg-preview.png" alt="Botox Lipotina">
+          <h4 id="p3">Botox Lipotina</h4>
+          <div class="desc">Fórmula nutritiva com blend de lipídios para selagem das cutículas.</div>
+          <div class="price">R$ 49,99</div>
+          <div class="action">
+            <a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Saiba mais</a>
+          </div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="p3">
+          <img src="images/products/botox/WhatsApp_Image_2025-10-24_at_5.36.09_PM-removebg-preview.png" alt="Botox Lipotina">
+          <h4 id="p3">Botox Lipotina</h4>
+          <div class="desc">Fórmula nutritiva com blend de lipídios para selagem das cutículas.</div>
+          <div class="price">R$ 49,99</div>
+          <div class="action">
+            <a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Saiba mais</a>
+          </div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="p3">
+          <img src="images/products/botox/WhatsApp_Image_2025-10-24_at_5.37.12_PM-removebg-preview.png" alt="Botox Lipotina">
+          <h4 id="p3">Botox Lipotina</h4>
+          <div class="desc">Fórmula nutritiva com blend de lipídios para selagem das cutículas.</div>
+          <div class="price">R$ 49,99</div>
+          <div class="action">
+            <a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Saiba mais</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Produtos Hidratação 400g -->
+    <section class="produtos">
+      <div class="section-title">
+        <h3>Produtos Hidratação 400g</h3>
+        <p>Linhas completas para reconstrução, hidratação e nutrição dos fios.</p>
+      </div>
+
+      <div class="product-list">
+        <article class="product-card animate-item" aria-labelledby="c1">
+          <img src="images/products/hidratacao400g/WhatsApp_Image_2025-10-24_at_5.15.13_PM-removebg-preview.png" alt="Cronograma Capilar Completo">
+          <h4 id="c1">Cronograma Capilar Completo</h4>
+          <div class="desc">Kit com produtos para todas as etapas do cronograma: reconstrução, hidratação e nutrição.</div>
+          <small>
+            de  <del style="color:red">R$45,00</del> por
+          </small>
+          <div class="price">R$ 29,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="c1">
+          <img src="images/products/hidratacao400g/WhatsApp_Image_2025-10-24_at_5.16.01_PM-removebg-preview.png" alt="Cronograma Capilar Completo">
+          <h4 id="c1">Cronograma Capilar Completo</h4>
+          <div class="desc">Kit com produtos para todas as etapas do cronograma: reconstrução, hidratação e nutrição.</div>
+          <small>
+            de  <del style="color:red">R$45,00</del> por
+          </small>
+          <div class="price">R$ 29,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="c1">
+          <img src="images/products/hidratacao400g/WhatsApp_Image_2025-10-24_at_5.17.15_PM-removebg-preview.png" alt="Cronograma Capilar Completo">
+          <h4 id="c1">Cronograma Capilar Completo</h4>
+          <div class="desc">Kit com produtos para todas as etapas do cronograma: reconstrução, hidratação e nutrição.</div>
+          <small>
+            de  <del style="color:red">R$45,00</del> por
+          </small>
+          <div class="price">R$ 29,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="c1">
+          <img src="images/products/hidratacao400g/WhatsApp_Image_2025-10-24_at_5.17.34_PM-removebg-preview.png" alt="Cronograma Capilar Completo">
+          <h4 id="c1">Cronograma Capilar Completo</h4>
+          <div class="desc">Kit com produtos para todas as etapas do cronograma: reconstrução, hidratação e nutrição.</div>
+          <small>
+            de  <del style="color:red">R$45,00</del> por
+          </small>
+          <div class="price">R$ 29,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="c1">
+          <img src="images/products/hidratacao400g/WhatsApp_Image_2025-10-24_at_5.18.14_PM-removebg-preview.png" alt="Cronograma Capilar Completo">
+          <h4 id="c1">Cronograma Capilar Completo</h4>
+          <div class="desc">Kit com produtos para todas as etapas do cronograma: reconstrução, hidratação e nutrição.</div>
+          <small>
+            de  <del style="color:red">R$45,00</del> por
+          </small>
+          <div class="price">R$ 29,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+        </article>
+        <!-- repita cards conforme necessário -->
+      </div>
+    </section>
+
+    <!-- Seções Hidratação (demonstradas com um bloco) -->
+    <section class="produtos">
+      <div class="section-title">
+        <h3>Produtos — Hidratação <mark>1kg</mark></h3>
+        <p>Máscaras e tratamentos que restituiam maciez e elasticidade.</p>
+      </div>
+
+      <div class="product-list">
+        <article class="product-card animate-item" aria-labelledby="h1">
+          <img src="images/products/hidratacao/WhatsApp_Image_2025-10-24_at_5.39.39_PM-removebg-preview.png" alt="Máscara Hidratante">
+          <h4 id="h1">Máscara Hidratante Profissional</h4>
+          <div class="desc">Ação imediata de reposição hídrica, toque sedoso e controle de frizz.</div>
+          <div class="price">R$ 79,99</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="h1">
+          <img src="images/products/hidratacao/WhatsApp_Image_2025-10-24_at_5.40.13_PM-removebg-preview.png" alt="Máscara Hidratante">
+          <h4 id="h1">Máscara Hidratante Profissional</h4>
+          <div class="desc">Ação imediata de reposição hídrica, toque sedoso e controle de frizz.</div>
+          <div class="price">R$ 79,99</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+        </article>
+        
+        <article class="product-card animate-item" aria-labelledby="h1">
+          <img src="images/products/hidratacao/WhatsApp_Image_2025-10-24_at_5.40.36_PM-removebg-preview.png" alt="Máscara Hidratante">
+          <h4 id="h1">Máscara Hidratante Profissional</h4>
+          <div class="desc">Ação imediata de reposição hídrica, toque sedoso e controle de frizz.</div>
+          <div class="price">R$ 79,99</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="h1">
+          <img src="images/products/hidratacao/WhatsApp_Image_2025-10-24_at_5.41.09_PM-removebg-preview.png" alt="Máscara Hidratante">
+          <h4 id="h1">Máscara Hidratante Profissional</h4>
+          <div class="desc">Ação imediata de reposição hídrica, toque sedoso e controle de frizz.</div>
+          <div class="price">R$ 79,99</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="h1">
+          <img src="images/products/hidratacao/WhatsApp_Image_2025-10-24_at_5.42.14_PM-removebg-preview.png" alt="Máscara Hidratante">
+          <h4 id="h1">Kit crescimento barba e cabelo</h4>
+          <div class="desc">Tônico pra fortalecimento.</div>
+          <div class="price">R$ 79,99</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+        </article>
+        <!-- repita cards conforme necessário -->
+      </div>
+    </section>
+
+    <!--Seções Progressivas-->
+    <section class="produtos">
+      <div class="section-title">
+        <h3>Produtos — Progressivas</h3>
+        <p>Finalizadores que proporcionam brilho, proteção térmica e controle do frizz.</p>
+      </div>
+
+      <div class="product-list progressivas">
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.19.29_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.20.49_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.21.25_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.22.13_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.22.32_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.24.00_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.24.46_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.26.16_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.26.59_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.29.27_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.30.48_PM-removebg-preview.png">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+
+        <article class="product-card animate-item" aria-labelledby="f1">
+          <img src="images/products/progressivas/WhatsApp_Image_2025-10-24_at_5.31.39_PM-removebg-preview.png" alt="Spray Finalizador Brilho Intenso">
+          <h4 id="f1">Spray Finalizador Brilho Intenso</h4>
+          <div class="desc">Proporciona brilho radiante e proteção térmica contra danos do calor.</div>
+          <small>de  <del style="color:red">R$159,00</del> por</small>
+          <div class="price">R$ 140,00</div>
+          <div class="action"><a class="whatsapp" href="#"><ion-icon name="logo-whatsapp"></ion-icon> Comprar</a></div>
+          <br>
+          <span class="tag">Promoção de 12%</span>
+        </article>
+        <!-- repita cards conforme necessário -->
+      </div>
+    </section>
+
+  </main>
+
+  <a id="whatsapp-float" href="https://wa.me/557798422081?text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es+sobre+os+produtos" target="_blank" rel="noopener" aria-label="Abrir chat WhatsApp">
+    <ion-icon name="logo-whatsapp"></ion-icon>
+  </a>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $(document).ready(function() {
+  
+      // Oculta todos os elementos .reveal inicialmente
+      $('.reveal').css({
+        opacity: 0,
+        transform: 'translateY(40px)',
+        transition: 'opacity 0.8s ease, transform 0.8s ease'
+      });
+  
+      // Função que exibe os elementos quando entram na tela
+      function revealOnScroll() {
+        $('.reveal').each(function() {
+          var elementTop = $(this).offset().top;
+          var windowBottom = $(window).scrollTop() + $(window).height();
+  
+          if (windowBottom > elementTop + 80) {
+            $(this).css({
+              opacity: 1,
+              transform: 'translateY(0)'
+            });
+          }
+        });
+      }
+  
+      // Roda no scroll e também no carregamento inicial
+      $(window).on('scroll', revealOnScroll);
+      revealOnScroll();
+    });
+  </script>
+
+  <footer role="contentinfo">
+    <p>Instagram: <a href="#" style="color: white;">@studiobypaula</a></p>
+    <p>© <span id="year">2024</span> Donna Fashion. Todos os direitos reservados.</p>
+  </footer>
+  
+</body>
+</html>

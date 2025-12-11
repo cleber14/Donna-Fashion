@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre - Donna Fashion</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fffafc;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #ffb6c1;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: opacity 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 0.8;
+    }
+
+    .about-section {
+      max-width: 1000px;
+      margin: 80px auto;
+      padding: 0 20px;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 1s ease;
+    }
+
+    .about-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .about-section h2 {
+      color: #d63384;
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    .about-section p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .highlight {
+      color: #d63384;
+      font-weight: 600;
+    }
+
+    .products-section {
+      background-color: #ffe4ec;
+      padding: 60px 20px;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 1s ease;
+    }
+
+    .products-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .products-section h3 {
+      color: #d63384;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    .product-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .product-card {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      width: 250px;
+      padding: 20px;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .product-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .product-card h4 {
+      color: #d63384;
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .product-card p {
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    footer {
+      background-color: #d63384;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .product-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Donna Fashion</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="about.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <section class="about-section">
+    <h2>Beleza Profissional com Propósito</h2>
+    <p>
+      A <span class="highlight">Donna Fashion</span> nasceu com um único objetivo: elevar o padrão da beleza profissional.  
+      Nossos produtos foram desenvolvidos especialmente para <strong>donas de salão</strong> e profissionais que valorizam  
+      a qualidade, o desempenho e o cuidado em cada detalhe.
+    </p>
+    <p>
+      Trabalhamos com fórmulas exclusivas, tecnologia avançada e ingredientes de alta performance — porque acreditamos  
+      que o verdadeiro resultado vem de produtos pensados para quem entende de beleza.
+    </p>
+    <p>
+      Mais do que estética, oferecemos uma experiência que reflete o poder, a confiança e o brilho de cada mulher que transforma  
+      o mundo ao seu redor com talento e paixão.
+    </p>
+  </section>
+
+  <section class="products-section">
+    <h3>Nossos Produtos</h3>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="imagens/produto1.jpg" alt="Linha Capilar Profissional">
+        <h4>Linha Capilar Profissional</h4>
+        <p>Tratamento intenso para brilho, força e maciez incomparáveis.</p>
+      </div>
+      <div class="product-card">
+        <img src="imagens/produto2.jpg" alt="Hidratação Premium">
+        <h4>Hidratação Premium</h4>
+        <p>Com ativos naturais e fórmula de alto desempenho para salões exigentes.</p>
+      </div>
+      <div class="product-card">
+        <img src="imagens/produto3.jpg" alt="Finalizadores e Óleos">
+        <h4>Finalizadores e Óleos</h4>
+        <p>Acabamento perfeito e proteção térmica para resultados de revista.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Donna Fashion • Beleza com Propósito
+  </footer>
+
+  <script>
+    $(document).ready(function() {
+      // Função para animar elementos quando aparecem na tela
+      $(window).on('scroll', function() {
+        $('.about-section, .products-section, .product-card').each(function() {
+          var elementTop = $(this).offset().top;
+          var windowBottom = $(window).scrollTop() + $(window).height();
+  
+          if (windowBottom > elementTop + 100) {
+            $(this).addClass('visible');
+          }
+        });
+      });
+  
+      // Dispara a verificação logo ao carregar a página
+      $(window).trigger('scroll');
+    });
+  </script>
+  
+</body>
+</html>
